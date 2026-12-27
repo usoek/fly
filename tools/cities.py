@@ -6,7 +6,7 @@ from PIL import Image, ImageFilter
 
 cache=Path('tools/cache')
 cache.mkdir(exist_ok=True)
-agent={'User-Agent':'NeonRushCityGame/1.0 github.com/keosu/fly'}
+agent={'User-Agent':'NeonRushCityGame/1.0 github.com/usoek/fly'}
 origins={
  'shanghai':('sh',121.5000,31.2375,'31.222,121.485,31.252,121.523'),
  'shenzhen':('sz',114.0555,22.5370,'22.518,114.034,22.554,114.073'),

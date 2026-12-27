@@ -1,12 +1,12 @@
 # NEON RUSH · 十六个世界
 
-[在线游玩](https://keosu.github.io/fly/) · [直接选关](https://keosu.github.io/fly/?worlds) · [极光过山车](https://keosu.github.io/fly/?world=aurora) · [海底漫游](https://keosu.github.io/fly/?world=wreck&tour) · [土星飞行](https://keosu.github.io/fly/?world=saturn) · [碧海冲浪](https://keosu.github.io/fly/?world=surf)
+[在线游玩](https://usoek.github.io/fly/) · [直接选关](https://usoek.github.io/fly/?worlds) · [极光过山车](https://usoek.github.io/fly/?world=aurora) · [海底漫游](https://usoek.github.io/fly/?world=wreck&tour) · [土星飞行](https://usoek.github.io/fly/?world=saturn) · [碧海冲浪](https://usoek.github.io/fly/?world=surf)
 
 ![世界选择](docs/images/worlds.webp)
 
 ## 安装和全屏
 
-用手机或电脑打开[线上版本](https://keosu.github.io/fly/)。Chrome 或 Edge 可点右上角下载图标安装，支持全屏的浏览器可用四角图标进入或退出全屏。iPhone、iPad 请在 Safari 的分享菜单中选择「添加到主屏幕」，如有「作为网页 App 打开」请开启。部分设备会保留系统状态栏或手势条。
+用手机或电脑打开[线上版本](https://usoek.github.io/fly/)。Chrome 或 Edge 可点右上角下载图标安装，支持全屏的浏览器可用四角图标进入或退出全屏。iPhone、iPad 请在 Safari 的分享菜单中选择「添加到主屏幕」，如有「作为网页 App 打开」请开启。部分设备会保留系统状态栏或手势条。
 
 游戏、选关和手机遥控器都使用固定横屏布局。安装版和全屏模式会向系统请求横屏。浏览器拒绝锁屏时，竖向窗口内的画面会顺时针旋转 90°，把手机顶部朝左横握即可。滑动和体感方向也会跟随画面。
 
@@ -27,8 +27,8 @@ npm start
 
 | 世界 | 玩法 | 素材与路线 |
 | --- | --- | --- |
-| 01 [上海夜航](https://keosu.github.io/fly/?world=shanghai) | 400 米跑酷 | 陆家嘴天际线、黄浦江、游船与斜拉桥 |
-| 02 [深圳光潮](https://keosu.github.io/fly/?world=shenzhen) | 600 米跑酷 | 福田中心区灯光秀、高架列车和追光隧道 |
+| 01 [上海夜航](https://usoek.github.io/fly/?world=shanghai) | 400 米跑酷 | 陆家嘴天际线、黄浦江、游船与斜拉桥 |
+| 02 [深圳光潮](https://usoek.github.io/fly/?world=shenzhen) | 600 米跑酷 | 福田中心区灯光秀、高架列车和追光隧道 |
 | 03 赤岩峡谷 | 飞机 | 沿科罗拉多大峡谷飞行 |
 | 04 珊瑚花园 | 潜艇 | 鱼群、蝠鲼、水母与珊瑚 |
 | 05 雪峰之巅 | 飞机 | 阿尔卑斯山勃朗峰地区 |
@@ -39,10 +39,10 @@ npm start
 | 10 熔金飞索 | 过山车 | 落日峡湾、陡降、垂直环 |
 | 11 极光回旋 | 过山车 | 冰原、极光、连续螺旋翻滚 |
 | 12 星核风暴 | 过山车 | 霓虹城、发光隧道和连续倒悬 |
-| 13 [北京金穹](https://keosu.github.io/fly/?world=beijing) | 520 米跑酷 | 国贸商务区、中国尊、飞檐与灯笼 |
+| 13 [北京金穹](https://usoek.github.io/fly/?world=beijing) | 520 米跑酷 | 国贸商务区、中国尊、飞檐与灯笼 |
 | 14 星环都市 | 400 米跑酷 | 星环高架、原创赛博城市 |
 | 15 东京暮光 | 600 米跑酷 | 新宿 12 栋实景楼宇和东京塔 |
-| 16 [碧海狂澜](https://keosu.github.io/fly/?world=surf) | 2400 米冲浪 | 晴空、夕阳、雷暴、夜海四重天色，海豚、鲸、虎鲸与巨浪隧道 |
+| 16 [碧海狂澜](https://usoek.github.io/fly/?world=surf) | 2400 米冲浪 | 晴空、夕阳、雷暴、夜海四重天色，海豚、鲸、虎鲸与巨浪隧道 |
 
 ![碧海狂澜](docs/images/surf.webp)
 
@@ -87,4 +87,4 @@ docs/         开发文档与截图
 ```
 
 - [开发指南](docs/development.md)：目录职责、测试、新增世界与发布
-- [素材说明](docs/assets.md)：来源、许可与重建方法，完整清单见[场景来源](https://keosu.github.io/fly/credits.html)
+- [素材说明](docs/assets.md)：来源、许可与重建方法，完整清单见[场景来源](https://usoek.github.io/fly/credits.html)

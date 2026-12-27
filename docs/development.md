@@ -39,7 +39,7 @@ npm test    # 单元测试，无需启动服务
 
 `npm test` 验证跑酷、碰撞、5 公里连续跑动、七条航线的穿环、护盾和漫游，三条过山车轨道和方向提示，以及冲浪的离散转向、护盾、冲刺和 24 片随机海域能否通过。启动服务后，可运行下列 Microsoft Edge 浏览器测试。测试与服务使用相同的 PORT 环境变量。
 
-- `npm run build` 后执行 `npm run test:pages`，验证静态子目录部署、WebRTC 配对、应用清单与断网启动。设置 `GAME_URL=https://keosu.github.io/fly/` 后，`test:pages` 和 `test:worlds` 可直接测试线上站点。
+- `npm run build` 后执行 `npm run test:pages`，验证静态子目录部署、WebRTC 配对、应用清单与断网启动。设置 `GAME_URL=https://usoek.github.io/fly/` 后，`test:pages` 和 `test:worlds` 可直接测试线上站点。
 - `npm run test:app` 验证手机全屏、滑动答题、暂停、横竖屏切换与潜艇碰撞。
 - `npm run test:pad` 使用两个页面验证拒绝权限后滑动、横屏切换、模拟四向倾斜、校准和暂停。也可指定 `GAME_URL` 连接线上站点。
 - `npm run test:browser` 测试扫码配对所用链接、遥控、断线、跑酷和重新开始。

@@ -65,5 +65,5 @@ npm start
 
 - 本地 `server/index.js` 提供 `/pad` 和 `/socket`。静态构建给两个页面注入 `data-pages`，通过 `pad.html`、PeerJS 信令和 WebRTC 直连。改配对逻辑时两条路径都要验证。
 - `scripts/build.js` 每次重建 `dist/`，复制依赖并根据资源内容和 `scripts/sw-template.js` 生成 `sw.js`。直接改源码或模板，避免修改生成物。旧缓存可能持续到所有游戏和遥控窗口关闭。
-- [源码仓库](https://github.com/keosu/fly) 的 `main` 存源码，`gh-pages` 存静态站点。仅推送 `main` 不会更新线上游戏。用户要求发布时，核对目标分支和提交内容，推送源码后执行 `npm run deploy`，等待 Pages 部署完成。
-- 验证[线上站点](https://keosu.github.io/fly/)时设置 `$env:GAME_URL='https://keosu.github.io/fly/'`，保留末尾斜杠。`test:pages`、`test:pad`、`test:worlds` 和 `npm run test:app` 支持该变量。回到本地测试前用 `Remove-Item Env:GAME_URL` 清除。
+- [源码仓库](https://github.com/usoek/fly) 的 `main` 存源码，`gh-pages` 存静态站点。仅推送 `main` 不会更新线上游戏。用户要求发布时，核对目标分支和提交内容，推送源码后执行 `npm run deploy`，等待 Pages 部署完成。
+- 验证[线上站点](https://usoek.github.io/fly/)时设置 `$env:GAME_URL='https://usoek.github.io/fly/'`，保留末尾斜杠。`test:pages`、`test:pad`、`test:worlds` 和 `npm run test:app` 支持该变量。回到本地测试前用 `Remove-Item Env:GAME_URL` 清除。

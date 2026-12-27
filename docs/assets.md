@@ -2,7 +2,7 @@
 
 完整链接和许可见 [场景来源](../public/credits.html)。从游戏内选关面板的「场景来源」也可进入。
 
-- 上海、深圳、北京近景使用 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright) 的楼宇轮廓和高度（ODbL 1.0）。高架赛道、桥梁、隧道、牌楼、建筑间距、灯光和交通为游戏设计。三地实拍远景分别来自 Wikimedia Commons 的 King of Hearts、Sparktour（均为 CC BY-SA 4.0）和 N509FZ（CC BY 4.0）。原片链接、修改说明和派生数据下载见[场景来源](https://keosu.github.io/fly/credits.html)。
+- 上海、深圳、北京近景使用 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright) 的楼宇轮廓和高度（ODbL 1.0）。高架赛道、桥梁、隧道、牌楼、建筑间距、灯光和交通为游戏设计。三地实拍远景分别来自 Wikimedia Commons 的 King of Hearts、Sparktour（均为 CC BY-SA 4.0）和 N509FZ（CC BY 4.0）。原片链接、修改说明和派生数据下载见[场景来源](https://usoek.github.io/fly/credits.html)。
 - 东京楼宇来自日本国土交通省 Project PLATEAU，东京塔改编自 libraz 的 [Tokyo Night Flight](https://github.com/libraz/tokyo-nightflight)。
 - 真实地形使用 Mapzen Terrain Tiles 的高程数据和 Sentinel-2 影像。Contains modified Copernicus Sentinel data 2023, 2024, 2025.
 - Poly Haven 提供 CC0 天空、岩石与地表材质，以及冲浪世界的浮标、航标、木桶、漂木和帆船。[mint.gg](https://mint.gg/free-3d-models) 提供 CC0 海豚、座头鲸、虎鲸、大白鲨、蝠鲼、飞鱼和海龟，游动动画在着色器中生成。WebGL Aquarium 提供鱼群、海草与水下遗迹，许可见 [aquarium.txt](../public/licenses/aquarium.txt)。
